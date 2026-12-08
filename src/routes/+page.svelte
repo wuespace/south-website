@@ -132,9 +132,9 @@
   <h3><mark>></mark> Groundstation</h3>
 
   <p>
-    To enable continuous receiving of data a custom build antenna tracker is used. As part of the <em
-      >RocketHD</em
-    > project we aim to point a 5.8GHz dish antenna with 0.5 degrees of precision.
+    To enable continuous receiving of data a custom build antenna tracker named <em>TREX</em> is used. As part of the
+    <em>RocketHD</em> project we aim to point a 5.8GHz dish antenna with 0.5 degrees of precision.
+    You can learn more about this project on the <a href="https://trex.wuespace.de">official TREX website</a>
   </p>
 
   <br />
